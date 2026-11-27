@@ -1,6 +1,0 @@
-Invoice ID,Date,Branch,City,Product line,Unit price,Quantity,Payment,Total
-INV048,2026-10-23,C,Nashik,Sports and travel,94.2,10,Cash,942.0
-INV093,2026-06-10,C,Nashik,Fashion accessories,92.87,10,Cash,928.7
-INV042,2026-12-20,B,Pune,Electronic accessories,96.79,9,Credit card,871.11
-INV019,2026-07-05,B,Pune,Food and beverages,84.65,10,Cash,846.5
-INV094,2026-06-08,C,Nashik,Fashion accessories,91.0,9,Ewallet,819.0
