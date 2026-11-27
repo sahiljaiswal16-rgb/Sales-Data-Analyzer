@@ -1,6 +1,0 @@
-SALES ANALYSIS SUMMARY
-======================
-Total Records: 100
-Total Revenue: 29175.75
-Total Quantity: 567
-Best Category: Fashion accessories
