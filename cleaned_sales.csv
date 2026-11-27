@@ -1,0 +1,101 @@
+Invoice ID,Date,Branch,City,Product line,Unit price,Quantity,Payment,Total
+INV001,2026-01-05,A,Mumbai,Health and beauty,74.69,7,Ewallet,522.83
+INV002,2026-01-08,B,Pune,Electronic accessories,15.28,5,Cash,76.4
+INV003,2026-01-12,A,Mumbai,Home and lifestyle,46.33,7,Credit card,324.31
+INV004,2026-02-03,C,Nashik,Sports and travel,58.22,8,Ewallet,465.76
+INV005,2026-02-15,B,Pune,Food and beverages,86.31,6,Cash,517.86
+INV006,2026-02-20,A,Mumbai,Fashion accessories,35.19,9,Credit card,316.71
+INV007,2026-03-02,C,Nashik,Electronic accessories,25.42,4,Ewallet,101.68
+INV008,2026-03-11,B,Pune,Food and beverages,93.2,5,Cash,466.0
+INV009,2026-03-18,A,Mumbai,Health and beauty,12.5,10,Credit card,125.0
+INV010,2026-03-25,C,Nashik,Home and lifestyle,64.8,3,Ewallet,194.4
+INV011,2026-05-06,C,Nashik,Electronic accessories,20.02,5,Cash,100.1
+INV012,2026-02-14,C,Nashik,Food and beverages,19.22,9,Ewallet,172.98
+INV013,2026-04-30,A,Mumbai,Food and beverages,12.68,4,Credit card,50.72
+INV014,2026-08-03,A,Mumbai,Electronic accessories,60.51,9,Ewallet,544.59
+INV015,2026-03-23,C,Nashik,Fashion accessories,35.04,1,Ewallet,35.04
+INV016,2026-06-22,B,Pune,Health and beauty,35.01,4,Cash,140.04
+INV017,2026-11-06,B,Pune,Home and lifestyle,18.7,6,Cash,112.2
+INV018,2026-07-13,C,Nashik,Health and beauty,51.35,2,Cash,102.7
+INV019,2026-07-05,B,Pune,Food and beverages,84.65,10,Cash,846.5
+INV020,2026-05-29,C,Nashik,Health and beauty,16.26,4,Cash,65.04
+INV021,2026-11-22,A,Mumbai,Home and lifestyle,44.21,8,Cash,353.68
+INV022,2026-12-26,B,Pune,Fashion accessories,41.97,5,Credit card,209.85
+INV023,2026-10-01,A,Mumbai,Fashion accessories,64.82,3,Credit card,194.46
+INV024,2026-11-24,A,Mumbai,Fashion accessories,51.6,5,Credit card,258.0
+INV025,2026-04-28,A,Mumbai,Health and beauty,71.62,1,Ewallet,71.62
+INV026,2026-10-18,B,Pune,Fashion accessories,34.1,4,Ewallet,136.4
+INV027,2026-11-26,A,Mumbai,Sports and travel,68.99,7,Cash,482.93
+INV028,2026-10-03,B,Pune,Home and lifestyle,22.57,9,Credit card,203.13
+INV029,2026-07-24,C,Nashik,Home and lifestyle,48.56,10,Cash,485.6
+INV030,2026-01-25,A,Mumbai,Health and beauty,55.86,2,Cash,111.72
+INV031,2026-11-02,C,Nashik,Health and beauty,24.4,7,Ewallet,170.8
+INV032,2026-09-28,B,Pune,Home and lifestyle,63.63,8,Credit card,509.04
+INV033,2026-12-16,A,Mumbai,Food and beverages,71.23,2,Ewallet,142.46
+INV034,2026-08-11,C,Nashik,Electronic accessories,40.62,5,Ewallet,203.1
+INV035,2026-09-14,A,Mumbai,Electronic accessories,95.84,5,Credit card,479.2
+INV036,2026-11-24,A,Mumbai,Food and beverages,88.35,5,Credit card,441.75
+INV037,2026-10-04,A,Mumbai,Food and beverages,23.76,3,Cash,71.28
+INV038,2026-02-27,C,Nashik,Home and lifestyle,39.17,1,Ewallet,39.17
+INV039,2026-02-10,A,Mumbai,Health and beauty,15.21,10,Credit card,152.1
+INV040,2026-03-06,B,Pune,Electronic accessories,83.44,9,Credit card,750.96
+INV041,2026-05-16,B,Pune,Food and beverages,95.22,3,Credit card,285.66
+INV042,2026-12-20,B,Pune,Electronic accessories,96.79,9,Credit card,871.11
+INV043,2026-08-13,B,Pune,Food and beverages,45.91,6,Ewallet,275.46
+INV044,2026-06-23,A,Mumbai,Health and beauty,32.31,2,Credit card,64.62
+INV045,2026-01-04,C,Nashik,Health and beauty,30.71,4,Credit card,122.84
+INV046,2026-01-17,C,Nashik,Home and lifestyle,15.3,2,Cash,30.6
+INV047,2026-04-20,C,Nashik,Food and beverages,31.42,8,Cash,251.36
+INV048,2026-10-23,C,Nashik,Sports and travel,94.2,10,Cash,942.0
+INV049,2026-02-18,B,Pune,Health and beauty,82.67,4,Credit card,330.68
+INV050,2026-08-28,B,Pune,Fashion accessories,41.89,7,Cash,293.23
+INV051,2026-02-01,C,Nashik,Sports and travel,68.81,2,Credit card,137.62
+INV052,2026-05-08,B,Pune,Electronic accessories,82.05,2,Cash,164.1
+INV053,2026-04-04,C,Nashik,Home and lifestyle,50.38,7,Ewallet,352.66
+INV054,2026-08-15,A,Mumbai,Food and beverages,88.7,2,Cash,177.4
+INV055,2026-01-08,A,Mumbai,Health and beauty,68.69,9,Cash,618.21
+INV056,2026-04-20,A,Mumbai,Sports and travel,46.58,8,Cash,372.64
+INV057,2026-05-16,A,Mumbai,Sports and travel,44.11,7,Ewallet,308.77
+INV058,2026-12-05,B,Pune,Fashion accessories,72.69,9,Ewallet,654.21
+INV059,2026-01-30,A,Mumbai,Food and beverages,27.09,4,Credit card,108.36
+INV060,2026-01-30,C,Nashik,Health and beauty,15.49,6,Credit card,92.94
+INV061,2026-03-22,B,Pune,Health and beauty,55.26,9,Credit card,497.34
+INV062,2026-11-01,A,Mumbai,Health and beauty,86.62,2,Credit card,173.24
+INV063,2026-05-07,A,Mumbai,Food and beverages,46.34,10,Credit card,463.4
+INV064,2026-12-03,A,Mumbai,Food and beverages,65.74,7,Credit card,460.18
+INV065,2026-04-15,C,Nashik,Fashion accessories,38.47,5,Credit card,192.35
+INV066,2026-03-09,B,Pune,Fashion accessories,31.48,7,Credit card,220.36
+INV067,2026-01-05,B,Pune,Sports and travel,51.15,2,Credit card,102.3
+INV068,2026-10-03,C,Nashik,Electronic accessories,99.65,2,Credit card,199.3
+INV069,2026-02-05,B,Pune,Electronic accessories,21.92,6,Ewallet,131.52
+INV070,2026-12-27,B,Pune,Home and lifestyle,24.2,9,Credit card,217.8
+INV071,2026-06-03,C,Nashik,Fashion accessories,57.6,9,Cash,518.4
+INV072,2026-10-11,A,Mumbai,Electronic accessories,33.8,2,Ewallet,67.6
+INV073,2026-04-15,B,Pune,Fashion accessories,64.43,6,Credit card,386.58
+INV074,2026-01-27,B,Pune,Health and beauty,55.49,5,Credit card,277.45
+INV075,2026-01-02,B,Pune,Home and lifestyle,84.64,1,Cash,84.64
+INV076,2026-08-15,C,Nashik,Food and beverages,98.18,3,Credit card,294.54
+INV077,2026-02-08,B,Pune,Fashion accessories,60.48,2,Cash,120.96
+INV078,2026-10-26,C,Nashik,Food and beverages,13.24,6,Cash,79.44
+INV079,2026-07-06,B,Pune,Health and beauty,21.47,5,Ewallet,107.35
+INV080,2026-07-01,A,Mumbai,Food and beverages,71.39,2,Ewallet,142.78
+INV081,2026-03-25,C,Nashik,Electronic accessories,77.45,4,Ewallet,309.8
+INV082,2026-07-30,A,Mumbai,Fashion accessories,26.14,6,Credit card,156.84
+INV083,2026-07-15,A,Mumbai,Health and beauty,34.01,2,Ewallet,68.02
+INV084,2026-06-29,A,Mumbai,Home and lifestyle,27.96,8,Cash,223.68
+INV085,2026-07-24,A,Mumbai,Home and lifestyle,12.13,4,Ewallet,48.52
+INV086,2026-06-29,A,Mumbai,Fashion accessories,97.02,5,Credit card,485.1
+INV087,2026-06-19,B,Pune,Health and beauty,71.16,9,Cash,640.44
+INV088,2026-01-20,B,Pune,Health and beauty,26.07,5,Credit card,130.35
+INV089,2026-08-12,B,Pune,Food and beverages,41.11,6,Credit card,246.66
+INV090,2026-04-08,A,Mumbai,Home and lifestyle,44.67,10,Cash,446.7
+INV091,2026-10-03,C,Nashik,Fashion accessories,49.25,9,Credit card,443.25
+INV092,2026-07-06,C,Nashik,Sports and travel,76.33,4,Cash,305.32
+INV093,2026-06-10,C,Nashik,Fashion accessories,92.87,10,Cash,928.7
+INV094,2026-06-08,C,Nashik,Fashion accessories,91.0,9,Ewallet,819.0
+INV095,2026-10-11,B,Pune,Electronic accessories,46.22,5,Cash,231.1
+INV096,2026-12-13,B,Pune,Fashion accessories,69.84,7,Cash,488.88
+INV097,2026-10-08,C,Nashik,Health and beauty,61.22,7,Ewallet,428.54
+INV098,2026-11-07,B,Pune,Fashion accessories,28.92,10,Ewallet,289.2
+INV099,2026-09-19,B,Pune,Sports and travel,49.76,4,Credit card,199.04
+INV100,2026-09-21,A,Mumbai,Fashion accessories,69.3,5,Credit card,346.5
